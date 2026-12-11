@@ -66,13 +66,6 @@ O app só consulta **fontes públicas** e mostra os dados como cada fonte já os
 Transparência, por exemplo, exibe o CPF mascarado). Ele não substitui uma consulta oficial à Receita Federal.
 Dados pessoais são protegidos pela **LGPD** (Lei Geral de Proteção de Dados): use apenas para finalidades legítimas.
 
-## Créditos
-
-O projeto partiu de um script de linha de comando criado por [Ziron](https://github.com/zr0n) (licença MIT).
-A partir dele, [Luiz Carlos](https://github.com/LuixCarlos00) construiu a interface gráfica, as abas de
-CNPJ, a rede de empresas, a consulta em lote, a busca no Jusbrasil, a comparação fonética de nomes,
-o instalador e os testes.
-
 ---
 
 Feito por [Luiz Carlos](https://luizcarlos-cv.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/luixcarlos00)
