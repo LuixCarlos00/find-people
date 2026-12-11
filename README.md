@@ -76,4 +76,15 @@ Dados pessoais são protegidos pela **LGPD** (Lei Geral de Proteção de Dados):
 
 ---
 
+## Aviso
+
+Este é um **projeto de estudo**, criado para aprender na prática as tecnologias usadas nele: Python, Tkinter,
+programação assíncrona, consumo de APIs, web crawling com Playwright e testes automatizados.
+
+O aplicativo **não é distribuído nem divulgado** para terceiros. O autor **não se responsabiliza** pelo uso
+indevido do código ou das informações obtidas com ele. Quem usar é responsável por respeitar a LGPD e os termos
+de uso de cada fonte consultada.
+
+---
+
 Feito por [Luiz Carlos](https://luizcarlos-cv.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/luixcarlos00)
