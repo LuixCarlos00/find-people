@@ -36,7 +36,10 @@ registros no Portal da Transparência e no Jusbrasil, com um **web crawler** que
 
 ## Vídeo
 
-<!-- VÍDEO: cole aqui o link ou arraste o arquivo de vídeo na edição do README pelo GitHub -->
+ 
+
+https://github.com/user-attachments/assets/74dee0f9-3d5f-4111-926c-dba67405d4ae
+
 
 ## Destaques de engenharia
 
