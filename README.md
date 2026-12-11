@@ -2,7 +2,7 @@
 
 Aplicativo desktop para consultar empresas e pessoas em **fontes públicas brasileiras**: dados cadastrais e
 quadro societário de um CNPJ, a rede de empresas ligadas a ele, consultas de CNPJ em lote e busca de
-registros no Portal da Transparência e no Jusbrasil.
+registros no Portal da Transparência e no Jusbrasil, com um **web crawler** que percorre as páginas de resultado.
 
 > Este repositório é a **vitrine** do projeto: README, telas e apresentação.
 
@@ -11,6 +11,8 @@ registros no Portal da Transparência e no Jusbrasil.
 ![asyncio](https://img.shields.io/badge/asyncio_%2B_aiohttp-2C5BB4)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![BrasilAPI](https://img.shields.io/badge/BrasilAPI-009C3B)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-555555)
+![Web Crawler](https://img.shields.io/badge/Web_Crawler-6E40C9)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 
 <!-- FOTO: docs/imagens/01-consulta-cnpj.png (aba Consulta CNPJ com uma empresa carregada) -->
@@ -35,10 +37,10 @@ registros no Portal da Transparência e no Jusbrasil.
 
 - **Consultas em paralelo com controle de ritmo:** `asyncio` + `aiohttp` com número de requisições simultâneas configurável, nova tentativa automática e respeito ao limite das APIs (HTTP 429).
 - **Fila e cache compartilhados** entre as abas de CNPJ: o mesmo CNPJ não é consultado duas vezes e as abas não disputam o limite da API.
-- **Rede de empresas andar por andar**, com profundidade e número máximo de empresas definidos pelo usuário, para não sair consultando sem fim.
+- **Rede de empresas como um crawler de grafo:** parte de um CNPJ e segue os sócios que são empresas, andar por andar, com profundidade e número máximo de empresas definidos pelo usuário, para não sair consultando sem fim.
 - **Comparação de nomes fonética para o português:** `Souza` = `Sousa`, `Filipe` = `Philippe`, `Kátia` = `Cátia`, com modo estrito e modo flexível.
 - **Fonte de CNPJ trocável:** migrou do CNPJ.ws para a BrasilAPI sem mexer nas telas, porque as duas fontes viram o mesmo modelo `Empresa`.
-- **Automação de navegador** com Playwright para a busca no Jusbrasil.
+- **Web crawler com Playwright:** abre a busca do Jusbrasil num navegador controlado por código, segue a paginação (botão de próxima página ou parâmetro na URL), lê os resultados do JSON embutido na página, coleta os links de cada perfil e extrai o texto deles com BeautifulSoup. Entre uma página e outra, faz pausas aleatórias para não sobrecarregar o site.
 - **Interface sem travar:** cada consulta roda fora da thread da tela, com progresso e log.
 - **Instalação de um comando** no Windows: traz Python, bibliotecas e navegador e cria os atalhos.
 - **Testes automatizados** com pytest para validação, fila, clientes de API e rede.
