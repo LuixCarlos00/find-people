@@ -34,6 +34,10 @@ registros no Portal da Transparência e no Jusbrasil, com um **web crawler** que
 
 **Rede de empresas:** parte de um CNPJ e segue os sócios que são empresas, com profundidade e número máximo de empresas definidos pelo usuário.
 
+## Vídeo
+
+<!-- VÍDEO: cole aqui o link ou arraste o arquivo de vídeo na edição do README pelo GitHub -->
+
 ## Destaques de engenharia
 
 - **Consultas em paralelo com controle de ritmo:** `asyncio` + `aiohttp` com número de requisições simultâneas configurável, nova tentativa automática e respeito ao limite das APIs (HTTP 429).
