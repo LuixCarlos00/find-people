@@ -15,7 +15,7 @@ registros no Portal da Transparência e no Jusbrasil, com um **web crawler** que
 ![Web Crawler](https://img.shields.io/badge/Web_Crawler-6E40C9)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 
-<!-- FOTO: docs/imagens/01-consulta-cnpj.png (aba Consulta CNPJ com uma empresa carregada) -->
+![Aba Consulta CNPJ: dados cadastrais, sócios, atividades e JSON](docs/imagens/01-consulta-cnpj.png)
 
 ---
 
@@ -30,8 +30,9 @@ registros no Portal da Transparência e no Jusbrasil, com um **web crawler** que
 
 ## Telas
 
-<!-- FOTOS: 02-rede-empresas.png, 03-lote-cnpj.png, 04-socios.png, 05-busca-pessoa.png em docs/imagens -->
-> Prints das telas em breve.
+![Aba Rede de empresas: árvore de empresas-sócias com profundidade e limite configuráveis](docs/imagens/02-rede-empresas.png)
+
+**Rede de empresas:** parte de um CNPJ e segue os sócios que são empresas, com profundidade e número máximo de empresas definidos pelo usuário.
 
 ## Destaques de engenharia
 
